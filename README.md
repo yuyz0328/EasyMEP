@@ -1,45 +1,25 @@
 # EasyMEP
 
-EasyMEP is an online system for maize ear phenotyping. It supports image upload, queued task execution, and result export.
+[中文](#中文) · [English](#english)
 
-The system currently supports:
+## 中文
 
-- upload of maize ear photographs captured on a customized measurement board
-- maize ear mask extraction and estimation of ear length and ear width traits
-- kernel recognition on cross-section images and extraction of row-related traits
-- kernel recognition on maize ear images and extraction of kernel-count traits
-- maize kernel thickness extraction
-- download of completed task result files
+EasyMEP 是一款用于玉米果穗和籽粒表型分析的桌面软件。它可以在本地批量处理图像，自动测量果穗长度、果穗宽度、粒长和粒宽等性状，并将结果导出为 Excel 表格。
 
-## Online Demo
+### 快速开始
 
-[Open EasyMEP](http://zeasystemsbio.hzau.edu.cn/tools/easymep/)
+下载 EasyMEP 的 ZIP 压缩包并完整解压，双击 `EasyMep.exe` 即可启动，无需安装。首次使用时，请按软件提示导出授权申请文件（`.req`），将其发给授权联系人，再导入对方返回的许可证（`.lic`）。
 
-## Sample Images
+- 如需咨询**硬件配置或软件授权**，请通过[实验室网站](https://zeasystemsbio.hzau.edu.cn/en/contact)联系我们，或致电王先生（+86 15926435160）。
+- 如需使用我们提供的**测试图片**体验分析功能，请发邮件至 [yuyz@webmail.hzau.edu.cn](mailto:yuyz@webmail.hzau.edu.cn) 申请试用授权。
 
-You can use the following sample images to test the online demo:
+## English
 
-![Sample 1](images/sample1.jpg)
-![Sample 2](images/sample2.jpg)
-![Sample 3](images/sample3.jpg)
+EasyMEP is a desktop application for maize ear and kernel phenotyping. It processes images in batches on your computer and automatically measures the length and width of maize ears and kernels. You can export the results to Excel.
 
-## Device Dependency
+### Quick start
 
-EasyMEP relies on a fixed-scale imaging setup, referred to as the **MEP Board**, for accurate maize ear trait extraction. The board design supports perspective correction and stable photography. Its main characteristics are:
+Download the EasyMEP ZIP file, extract all files, and double-click `EasyMep.exe` to launch the application. No installation is required. On first use, follow the prompts to export a license request file (`.req`). Send it to your licensing contact, then import the license file (`.lic`) you receive.
 
-- a background grid with 1 cm × 1 cm spacing, enabling size calibration from the image
-- grooves used to stabilize maize ears and reduce rolling caused by uneven shape
-- black-and-white corner markers used for perspective rectification
-- a recommended camera-to-board distance of approximately 130 cm to reduce imaging error
-
-![MEP Board Design](images/design.jpg)
-
-![MEP Board](images/mep-board.jpg)
-
-## Notes
-
-- The public demo is intended for lightweight testing with sample images.
-- The EasyMEP function is currently deployed on a CPU server, so its processing speed is relatively slow. It will be migrated to a GPU server for service in the future.
-- To reduce server load, users should not upload more than 1 GB of images at one time.
-- When uploading images, landscape orientation is recommended. Small rotations do not affect EasyMEP corner detection.
-- For further information about EasyMEP, please contact `yuyz@webmail.hzau.edu.cn`.
+- For help with **hardware configuration or software licensing**, contact us through our [lab website](https://zeasystemsbio.hzau.edu.cn/en/contact) or call Mr. Wang at +86 15926435160.
+- To try EasyMEP with our **sample images**, email [yuyz@webmail.hzau.edu.cn](mailto:yuyz@webmail.hzau.edu.cn) to request a trial license.
